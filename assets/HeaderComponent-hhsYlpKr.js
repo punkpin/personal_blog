@@ -1,0 +1,1 @@
+import{_ as o}from"./userStore-QQ4jeLNU.js";import{c as t,o as r,b as n}from"./index-Be3ts641.js";const s={},a={style:{height:"60px","line-height":"60px",background:"white","border-bottom":"1px solid #eee"}};function c(d,e){return r(),t("div",a,[...e[0]||(e[0]=[n("span",{style:{padding:"0 20px"}},"博客导航栏 (Header)",-1)])])}const _=o(s,[["render",c]]);export{_ as H};
